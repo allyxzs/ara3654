@@ -1,0 +1,33 @@
+{
+ "n": 3654,
+ "name": "Borders & Territories Field Practice Coach",
+ "function": "plans a gentle field-practice routine for border stretches: sessions, waypoints, review time and a 4-week goal",
+ "palette": "#e879f9",
+ "layout": "bench",
+ "port": 36540,
+ "defaults": [
+  3.0,
+  40.0,
+  8.0,
+  25.0
+ ],
+ "result": [
+  2.0,
+  24.0,
+  30.0,
+  12.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Waypoints per session",
+  "Review share (%)"
+ ],
+ "outputs": [
+  "Practice hours per week",
+  "Waypoints per week",
+  "Review minutes per week",
+  "4-week sessions goal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 20 #e879f944 34 76 18 106 32 V100 #e879f976 86 44 102 14 88Z\" fill=\"none\" stroke=\"#e879f9\" stroke-width=\"8\"/><path d=\"M60 26 V94\" stroke=\"#e879f9\" stroke-width=\"6\" stroke-dasharray=\"9 8\"/></svg>"
+}
