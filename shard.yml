@@ -1,0 +1,10 @@
+name: ara3654
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Borders & Territories Field Practice Coach — plans a gentle field-practice routine for border stretches: sessions, waypoints, review time and a 4-week goal (ARA 3654, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3654:
+    main: src/main.cr
